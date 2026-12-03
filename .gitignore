@@ -1,0 +1,25 @@
+# LTspice generated files
+*.raw
+*.log
+*.op.raw
+*.net
+*.bak
+
+# Python temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Temporary and duplicate files
+
+
+~$*.docx
+
+# Large intermediate data 
+gf180_nmos_test_parsed.npz
+
+# Operating system files
+Thumbs.db
+.DS_Store
